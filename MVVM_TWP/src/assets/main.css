@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+* {
+    box-sizing: border-box;
+
+    /* IE & Edge */
+    -ms-overflow-style: none;
+    /* Firefox */
+    scrollbar-width: none;
+
+    transition: scale 0.3s;
+}
+
+*::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    background-color: rgba(31, 31, 33);
+}
